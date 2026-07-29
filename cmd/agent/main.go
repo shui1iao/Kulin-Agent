@@ -33,17 +33,17 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/resolver"
 
-	"github.com/shuijiao1/Kulin-Agent/cmd/agent/commands"
-	"github.com/shuijiao1/Kulin-Agent/model"
-	fm "github.com/shuijiao1/Kulin-Agent/pkg/fm"
-	"github.com/shuijiao1/Kulin-Agent/pkg/fsnotifyx"
-	"github.com/shuijiao1/Kulin-Agent/pkg/logger"
-	"github.com/shuijiao1/Kulin-Agent/pkg/monitor"
-	"github.com/shuijiao1/Kulin-Agent/pkg/processgroup"
-	"github.com/shuijiao1/Kulin-Agent/pkg/pty"
-	"github.com/shuijiao1/Kulin-Agent/pkg/util"
-	utlsx "github.com/shuijiao1/Kulin-Agent/pkg/utls"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/cmd/agent/commands"
+	"github.com/shui1iao/Kulin-Agent/model"
+	fm "github.com/shui1iao/Kulin-Agent/pkg/fm"
+	"github.com/shui1iao/Kulin-Agent/pkg/fsnotifyx"
+	"github.com/shui1iao/Kulin-Agent/pkg/logger"
+	"github.com/shui1iao/Kulin-Agent/pkg/monitor"
+	"github.com/shui1iao/Kulin-Agent/pkg/processgroup"
+	"github.com/shui1iao/Kulin-Agent/pkg/pty"
+	"github.com/shui1iao/Kulin-Agent/pkg/util"
+	utlsx "github.com/shui1iao/Kulin-Agent/pkg/utls"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 var (
@@ -764,7 +764,7 @@ func doSelfUpdate(useLocalVersion bool) (exit bool) {
 			printf("更新失败: %v", erru)
 			return
 		}
-		latest, err = updater.UpdateSelf(v, "shuijiao1/Kulin-Agent")
+		latest, err = updater.UpdateSelf(v, "shui1iao/Kulin-Agent")
 	case agentConfig.UseAtomGitToUpgrade:
 		updater, erru := selfupdate.NewAtomGitUpdater(selfupdate.Config{
 			BinaryName: binaryName,
@@ -773,7 +773,7 @@ func doSelfUpdate(useLocalVersion bool) (exit bool) {
 			printf("更新失败: %v", erru)
 			return
 		}
-		latest, err = updater.UpdateSelf(v, "shuijiao1/Kulin-Agent")
+		latest, err = updater.UpdateSelf(v, "shui1iao/Kulin-Agent")
 	case monitor.CachedCountryCode == "cn":
 		if rand.Intn(2) == 0 {
 			updater, erru := selfupdate.NewGiteeUpdater(selfupdate.Config{
@@ -783,7 +783,7 @@ func doSelfUpdate(useLocalVersion bool) (exit bool) {
 				printf("更新失败: %v", erru)
 				return
 			}
-			latest, err = updater.UpdateSelf(v, "shuijiao1/Kulin-Agent")
+			latest, err = updater.UpdateSelf(v, "shui1iao/Kulin-Agent")
 		} else {
 			updater, erru := selfupdate.NewAtomGitUpdater(selfupdate.Config{
 				BinaryName: binaryName,
@@ -792,7 +792,7 @@ func doSelfUpdate(useLocalVersion bool) (exit bool) {
 				printf("更新失败: %v", erru)
 				return
 			}
-			latest, err = updater.UpdateSelf(v, "shuijiao1/Kulin-Agent")
+			latest, err = updater.UpdateSelf(v, "shui1iao/Kulin-Agent")
 		}
 	default:
 		updater, erru := selfupdate.NewUpdater(selfupdate.Config{
@@ -802,7 +802,7 @@ func doSelfUpdate(useLocalVersion bool) (exit bool) {
 			printf("更新失败: %v", erru)
 			return
 		}
-		latest, err = updater.UpdateSelf(v, "shuijiao1/Kulin-Agent")
+		latest, err = updater.UpdateSelf(v, "shui1iao/Kulin-Agent")
 	}
 
 	if err != nil {

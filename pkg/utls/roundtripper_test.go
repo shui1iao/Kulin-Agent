@@ -7,8 +7,8 @@ import (
 
 	utls "github.com/refraction-networking/utls"
 
-	"github.com/shuijiao1/Kulin-Agent/pkg/util"
-	utlsx "github.com/shuijiao1/Kulin-Agent/pkg/utls"
+	"github.com/shui1iao/Kulin-Agent/pkg/util"
+	utlsx "github.com/shui1iao/Kulin-Agent/pkg/utls"
 )
 
 const url = "https://www.patreon.com/login"

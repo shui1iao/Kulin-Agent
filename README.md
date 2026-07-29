@@ -7,13 +7,13 @@ Kulin Agent 是 Kulin 面板配套的轻量服务器探针，基于 Nezha Agent 
 Linux / macOS：
 
 ```bash
-curl -L https://raw.githubusercontent.com/shuijiao1/Kulin/master/script/agent-install.sh -o kulin-agent.sh && chmod +x kulin-agent.sh && env KULIN_SERVER=<面板Agent地址:端口> KULIN_TLS=true KULIN_CLIENT_SECRET=<Agent密钥> ./kulin-agent.sh
+curl -L https://raw.githubusercontent.com/shui1iao/Kulin/master/script/agent-install.sh -o kulin-agent.sh && chmod +x kulin-agent.sh && env KULIN_SERVER=<面板Agent地址:端口> KULIN_TLS=true KULIN_CLIENT_SECRET=<Agent密钥> ./kulin-agent.sh
 ```
 
 Windows PowerShell：
 
 ```powershell
-$env:KULIN_SERVER="<面板Agent地址:端口>";$env:KULIN_TLS="true";$env:KULIN_CLIENT_SECRET="<Agent密钥>";Invoke-WebRequest https://raw.githubusercontent.com/shuijiao1/Kulin/master/script/agent-install.ps1 -OutFile C:\kulin-agent.ps1;powershell.exe C:\kulin-agent.ps1
+$env:KULIN_SERVER="<面板Agent地址:端口>";$env:KULIN_TLS="true";$env:KULIN_CLIENT_SECRET="<Agent密钥>";Invoke-WebRequest https://raw.githubusercontent.com/shui1iao/Kulin/master/script/agent-install.ps1 -OutFile C:\kulin-agent.ps1;powershell.exe C:\kulin-agent.ps1
 ```
 
 可选环境变量：

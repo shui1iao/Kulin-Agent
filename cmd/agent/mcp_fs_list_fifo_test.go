@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/model"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 // fs.list must not open a non-directory target. Opening a FIFO read-only

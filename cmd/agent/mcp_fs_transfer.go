@@ -16,8 +16,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/model"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 // gRPC Go ClientStream 不允许两个 goroutine 并发调用 SendMsg

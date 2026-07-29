@@ -8,7 +8,7 @@ import (
 
 	"github.com/shirou/gopsutil/v4/sensors"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
+	"github.com/shui1iao/Kulin-Agent/model"
 )
 
 var sensorIgnoreList = []string{

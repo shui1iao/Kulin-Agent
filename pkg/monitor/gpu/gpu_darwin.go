@@ -10,7 +10,7 @@ import (
 
 	"github.com/ebitengine/purego"
 
-	"github.com/shuijiao1/Kulin-Agent/pkg/util"
+	"github.com/shui1iao/Kulin-Agent/pkg/util"
 )
 
 type (

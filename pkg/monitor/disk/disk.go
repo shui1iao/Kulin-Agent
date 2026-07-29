@@ -10,7 +10,7 @@ import (
 
 	psDisk "github.com/shirou/gopsutil/v4/disk"
 
-	"github.com/shuijiao1/Kulin-Agent/pkg/util"
+	"github.com/shui1iao/Kulin-Agent/pkg/util"
 )
 
 type DiskKeyType string

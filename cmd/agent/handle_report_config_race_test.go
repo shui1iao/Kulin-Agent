@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
+	"github.com/shui1iao/Kulin-Agent/model"
 )
 
 // Race scenario: handleReportConfigTask reads `agentConfig.DisableCommandExecute`

@@ -5,7 +5,7 @@ package gpu
 import (
 	"context"
 
-	"github.com/shuijiao1/Kulin-Agent/pkg/monitor/gpu/vendor"
+	"github.com/shui1iao/Kulin-Agent/pkg/monitor/gpu/vendor"
 )
 
 const (

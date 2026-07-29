@@ -8,9 +8,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/shuijiao1/Kulin-Agent/pkg/logger"
-	"github.com/shuijiao1/Kulin-Agent/pkg/util"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/pkg/logger"
+	"github.com/shui1iao/Kulin-Agent/pkg/util"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 var (

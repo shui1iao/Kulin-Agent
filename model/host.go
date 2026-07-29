@@ -1,7 +1,7 @@
 package model
 
 import (
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 type SensorTemperature struct {

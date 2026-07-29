@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/model"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 // fs.transfer 的 pre-IOStream 早退路径必须经过 attach 后用 NZTE 显式上报，

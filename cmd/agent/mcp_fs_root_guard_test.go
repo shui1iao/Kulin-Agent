@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/model"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 // TestIsFilesystemRootRejectsVolumeRoots is the red-bar test for the

@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/model"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 // 当 server.exec 走超时分支时，cleanup 顺序必须是：

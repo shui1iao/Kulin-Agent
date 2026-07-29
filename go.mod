@@ -1,4 +1,4 @@
-module github.com/shuijiao1/Kulin-Agent
+module github.com/shui1iao/Kulin-Agent
 
 go 1.26
 

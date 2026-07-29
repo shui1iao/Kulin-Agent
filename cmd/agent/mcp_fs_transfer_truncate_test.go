@@ -6,7 +6,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
+	"github.com/shui1iao/Kulin-Agent/model"
 )
 
 // xferSender / capturingXferSender 是给 streamFileChunks 用的最小写出接口：

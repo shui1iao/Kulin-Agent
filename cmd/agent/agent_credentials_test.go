@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
+	"github.com/shui1iao/Kulin-Agent/model"
 )
 
 // AuthHandler 闭包原先直接读全局 agentConfig.ClientSecret/UUID；applyPendingReload

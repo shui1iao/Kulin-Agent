@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 	"google.golang.org/grpc/metadata"
 )
 

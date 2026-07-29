@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/model"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 // Parent sh detaches a same-process-group grandchild (no setsid). Parent

@@ -18,9 +18,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/shuijiao1/Kulin-Agent/model"
-	"github.com/shuijiao1/Kulin-Agent/pkg/processgroup"
-	pb "github.com/shuijiao1/Kulin-Agent/proto"
+	"github.com/shui1iao/Kulin-Agent/model"
+	"github.com/shui1iao/Kulin-Agent/pkg/processgroup"
+	pb "github.com/shui1iao/Kulin-Agent/proto"
 )
 
 const (
